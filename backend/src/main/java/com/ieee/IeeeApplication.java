@@ -36,7 +36,7 @@ public class IeeeApplication implements CommandLineRunner {
 
     @Override
     public void run(String... args) throws Exception {
-        System.out.println("Starting Woaaah");
+        System.out.println(" ------ Started Backend Service -------");
 
   	
 	// 	try{System.out.println("Starting ");
